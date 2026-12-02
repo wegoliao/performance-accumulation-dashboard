@@ -1,8 +1,8 @@
 {
   "status": "SUCCESS",
-  "generated_at": "2026-11-30T22:01:47+00:00",
+  "generated_at": "2026-12-02T06:08:01+00:00",
   "source_data_asof": "2026-09-17",
-  "actual_valuation_asof": "2026-11-30",
+  "actual_valuation_asof": "2026-12-02",
   "source_capture_time": null,
   "source_status": "USER_PASTED_INTRADAY_SNAPSHOT",
   "snapshot_reconciliation": "PASS",
@@ -24,8 +24,8 @@
       "rows": 0
     },
     "benchmark_nav.csv": {
-      "sha256": "3e71cf7fde8665b69ca090ff9b44f09b50d50ca558e36fe4282386cd416f7d0f",
-      "rows": 614
+      "sha256": "87c31323c97316737f0b28fb3efce79560ef2b681f15a71d9dd301c2219848b5",
+      "rows": 618
     },
     "actual_fills.csv": {
       "sha256": "2ca901ae683546c1fc9a0188cc28c1d6849750264b675191a006f917041a8781",
@@ -68,14 +68,14 @@
   "history": {
     "account_nav_observations": 1,
     "account_return_observations": 0,
-    "analysis_return_observations": 75,
+    "analysis_return_observations": 77,
     "analysis_basis": "ACTUAL_FOUR_STRATEGY_LIQUIDATION_NAV",
     "mtm_diagnostics": {
       "status": "OK",
-      "covered_days": 307,
+      "covered_days": 309,
       "skipped_days": 0,
       "first_covered": "2025-08-25",
-      "last_covered": "2026-11-30",
+      "last_covered": "2026-12-02",
       "missing": [],
       "calendar_source": "TAIEX",
       "basis": "SIMULATED_CONSTANT_HOLDINGS"
@@ -327,33 +327,33 @@
     ],
     "basket_lane": {
       "basis": "SIMULATED_CONSTANT_HOLDINGS",
-      "observations": 306,
+      "observations": 308,
       "status": "OK",
       "metrics": {
-        "total_return": 0.6127959141567916,
-        "cagr": 0.4591806104252285,
-        "volatility": 0.34620586830290584,
-        "sharpe": 1.3114837037447176,
-        "sortino": 1.693366593115762,
+        "total_return": 0.6262809087974428,
+        "cagr": 0.4663857514855363,
+        "volatility": 0.3468720424365829,
+        "sharpe": 1.3219061454493106,
+        "sortino": 1.7155429730244265,
         "max_drawdown": -0.3327035121885358,
-        "calmar": 1.3801495734286717,
+        "calmar": 1.401805915476016,
         "worst_day": -0.07799901132713805,
-        "positive_day_ratio": 0.5620915032679739
+        "positive_day_ratio": 0.5616883116883117
       },
       "relative_to_TAIEX": {
-        "alpha": -0.0026798144876805418,
-        "beta": 0.9514816163960766,
-        "r_squared": 0.693406192067322,
-        "tracking_error": 0.19226019274013667,
-        "information_ratio": -0.13507346373617957,
-        "overlap_returns": 306.0
+        "alpha": 0.000797456452145383,
+        "beta": 0.9544308725559814,
+        "r_squared": 0.6914220096252041,
+        "tracking_error": 0.1931781863155014,
+        "information_ratio": -0.10900303806783895,
+        "overlap_returns": 308.0
       },
       "capture": {
-        "up_capture": 0.943712997955754,
-        "down_capture": 0.9430133731459208,
-        "up_days": 171.0,
-        "down_days": 135.0,
-        "hit_rate_vs_benchmark": 0.47058823529411764
+        "up_capture": 0.9529376059798055,
+        "down_capture": 0.9519255800184625,
+        "up_days": 172.0,
+        "down_days": 136.0,
+        "hit_rate_vs_benchmark": 0.4707792207792208
       },
       "drawdown": {
         "max_drawdown": -0.3327035121885358,
@@ -361,18 +361,18 @@
         "trough_date": "2026-11-20",
         "recovery_date": null,
         "underwater_days": 37,
-        "current_drawdown": -0.23880136745869418
+        "current_drawdown": -0.23243679312527188
       },
       "benchmark_TAIEX": {
-        "total_return": 0.6937391926146892,
-        "cagr": 0.5167796936454392,
-        "volatility": 0.3029897111766198,
-        "sharpe": 1.584253810890081,
-        "sortino": 2.219811577322639,
+        "total_return": 0.6991953003165909,
+        "cagr": 0.5178965198662691,
+        "volatility": 0.30220136296734124,
+        "sharpe": 1.5869858728272017,
+        "sortino": 2.2242070200944815,
         "max_drawdown": -0.2767674476717873,
-        "calmar": 1.867198248900562,
+        "calmar": 1.8712335002649287,
         "worst_day": -0.06473887769375475,
-        "positive_day_ratio": 0.5588235294117647
+        "positive_day_ratio": 0.5584415584415584
       }
     },
     "strategy_series": [
@@ -562,7 +562,7 @@
     "strategy_diagnostics": {
       "TRUST": {
         "cash_twd": 297246.04,
-        "liquidation_value_twd": 154723.0,
+        "liquidation_value_twd": 155165.0,
         "active_positions": {
           "1717": 1210.0,
           "2489": 3000.0
@@ -575,7 +575,7 @@
       },
       "MARGIN": {
         "cash_twd": 405703.69,
-        "liquidation_value_twd": 92516.99999999994,
+        "liquidation_value_twd": 93693.60000000003,
         "active_positions": {
           "2637": 1000.0,
           "6108": 136.0
@@ -583,7 +583,7 @@
       },
       "BREAKOUT": {
         "cash_twd": 420378.31,
-        "liquidation_value_twd": 70159.0,
+        "liquidation_value_twd": 70679.00000000006,
         "active_positions": {
           "3006": 348.0
         }
@@ -595,16 +595,16 @@
       },
       "unassigned": {},
       "last_fill_date": "2026-10-12",
-      "valuation_asof": "2026-11-30",
+      "valuation_asof": "2026-12-02",
       "valuation_basis": "OFFICIAL_CLOSE_ESTIMATED_LIQUIDATION_CARRY_FORWARD_POSITIONS",
-      "bundle_current_pnl_twd": -36393.0,
+      "bundle_current_pnl_twd": -34254.39999999991,
       "active_fill_cash_out_twd": 535167.0,
       "source_active_cost_ex_unassigned_twd": 817737.0,
       "active_cost_basis_gap_twd": -282570.0,
       "post_snapshot_fill_cash_out_twd": 91529.0
     },
     "strategy_actual_gap_report": {
-      "asof": "2026-11-30",
+      "asof": "2026-12-02",
       "method": "DESCRIPTIVE_EXACT_ALGEBRA_NOT_CAUSAL_ATTRIBUTION",
       "strategies": {
         "TRUST": {
@@ -642,8 +642,8 @@
           },
           "dominant_driver": "已實現",
           "active_vs_benchmarks": {
-            "0050": 0.08988367712230215,
-            "TAIEX": 0.10416341254690308
+            "0050": 0.08604674666666666,
+            "TAIEX": 0.1012151896268849
           },
           "execution": {
             "observations": 3,
@@ -872,8 +872,8 @@
           },
           "dominant_driver": "已實現",
           "active_vs_benchmarks": {
-            "0050": 0.11626351712230212,
-            "TAIEX": 0.13054325254690305
+            "0050": 0.11242658666666663,
+            "TAIEX": 0.12759502962688488
           },
           "execution": {
             "observations": 4,
@@ -1092,8 +1092,8 @@
           },
           "dominant_driver": "現金／未投入",
           "active_vs_benchmarks": {
-            "0050": 0.09237374458071605,
-            "TAIEX": 0.10665348000531698
+            "0050": 0.08853681412508056,
+            "TAIEX": 0.1037052570852988
           },
           "execution": {
             "observations": 1,
@@ -1315,8 +1315,8 @@
           },
           "dominant_driver": "現金／未投入",
           "active_vs_benchmarks": {
-            "0050": 0.09176821712230214,
-            "TAIEX": 0.10604795254690307
+            "0050": 0.08793128666666665,
+            "TAIEX": 0.10309972962688489
           },
           "execution": {
             "observations": 1,
@@ -1491,8 +1491,8 @@
         }
       },
       "benchmarks": {
-        "0050": -0.07050359712230214,
-        "TAIEX": -0.08478333254690307
+        "0050": -0.06666666666666665,
+        "TAIEX": -0.0818351096268849
       },
       "summary": {
         "combined_actual_return": 0.027068691864603475,
@@ -1503,8 +1503,8 @@
         "card_members": 45,
         "deployed_fraction": 0.20973329013539652,
         "combined_vs_benchmarks": {
-          "0050": 0.09757228898690562,
-          "TAIEX": 0.11185202441150655
+          "0050": 0.09373535853127013,
+          "TAIEX": 0.10890380149148837
         },
         "execution_observations": 9,
         "execution_status": "WAITING_MIN_30_SIGNAL_FILLS",
@@ -1523,13 +1523,13 @@
     "risk_metric_status": "OK",
     "relative_metric_status": "OK",
     "period_returns": {
-      "今日": 0.008101542508968773,
-      "近一週": 0.013743621662068994,
-      "近一月": -0.03366948090480426,
-      "近一季": -0.04495039995112904,
+      "今日": -0.005351657740827909,
+      "近一週": 0.014811872584670205,
+      "近一月": -0.019681028951478496,
+      "近一季": -0.04957074418692686,
       "近一年": null,
-      "YTD": -0.01819649999999995,
-      "累計": -0.01819649999999995
+      "YTD": -0.017127199999999898,
+      "累計": -0.017127199999999898
     }
   },
   "safety": {
