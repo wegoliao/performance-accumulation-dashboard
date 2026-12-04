@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T10:36:09",
+  "generated_at": "2026-12-04T17:21:40",
   "signal_asof": "2026-10-12",
-  "price_asof": "2026-12-03",
-  "snapshot_asof": "2026-12-03",
+  "price_asof": "2026-12-04",
+  "snapshot_asof": "2026-12-04",
   "actions": 11,
   "profiled": 6,
   "missing_history": [
