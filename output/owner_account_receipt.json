@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:49:39+00:00",
+  "generated_at": "2026-12-09T23:44:20+00:00",
   "account": {
     "asof": "2026-10-02",
     "first_trade": "2025-08-01",
@@ -593,32 +593,32 @@
       },
       "marks": {
         "1717": {
-          "date": "2026-12-08",
-          "close": "52.1000",
+          "date": "2026-12-09",
+          "close": "51.2000",
           "source": "TWSE_STOCK_DAY"
         },
         "2489": {
-          "date": "2026-12-08",
-          "close": "29.0000",
+          "date": "2026-12-09",
+          "close": "29.2500",
           "source": "TWSE_STOCK_DAY"
         },
         "2637": {
-          "date": "2026-12-08",
-          "close": "91.3000",
+          "date": "2026-12-09",
+          "close": "90.0000",
           "source": "TWSE_STOCK_DAY"
         },
         "3006": {
-          "date": "2026-12-08",
-          "close": "200.0000",
+          "date": "2026-12-09",
+          "close": "198.0000",
           "source": "TWSE_STOCK_DAY"
         },
         "6108": {
-          "date": "2026-12-08",
-          "close": "34.4500",
+          "date": "2026-12-09",
+          "close": "33.6000",
           "source": "TWSE_STOCK_DAY"
         }
       },
-      "marks_asof": "2026-12-08",
+      "marks_asof": "2026-12-09",
       "long_closes": [
         {
           "stock_code": "3702",
@@ -950,9 +950,9 @@
       "realized": "-14418.00",
       "cash_change": "-690234.000000",
       "open_cost": "675866.000000",
-      "market_value": "572152.8000000000",
-      "unrealized": "-103713.2000000000",
-      "combined": "-118131.2000000000",
+      "market_value": "564080.5000000000",
+      "unrealized": "-111785.5000000000",
+      "combined": "-126203.5000000000",
       "short_remaining_shares": "0",
       "exact_net_status": "EXACT_MATCHED_SETTLEMENTS",
       "coverage_status": "MATCHED_TRADES_WITH_ONE_UNKNOWN_COST",
@@ -2026,7 +2026,7 @@
     "current": {
       "since": "2026-10-02",
       "last_trade": "2026-10-12",
-      "marks_asof": "2026-12-08",
+      "marks_asof": "2026-12-09",
       "trades": [
         {
           "trade_id": "X-069D-20261006",
@@ -2356,11 +2356,11 @@
           "stock_name": "長興",
           "shares": "1210",
           "cost": "98997",
-          "close": "52.1000",
-          "gross": "63041.0000",
-          "est_sell_cost": "278",
-          "value": "62763.0000",
-          "pnl": "-36234.0000",
+          "close": "51.2000",
+          "gross": "61952.0000",
+          "est_sell_cost": "273",
+          "value": "61679.0000",
+          "pnl": "-37318.0000",
           "strategies": [
             "TRUST"
           ]
@@ -2370,11 +2370,11 @@
           "stock_name": "瑞軒",
           "shares": "3000",
           "cost": "118819",
-          "close": "29.0000",
-          "gross": "87000.0000",
-          "est_sell_cost": "384",
-          "value": "86616.0000",
-          "pnl": "-32203.0000",
+          "close": "29.2500",
+          "gross": "87750.0000",
+          "est_sell_cost": "388",
+          "value": "87362.0000",
+          "pnl": "-31457.0000",
           "strategies": [
             "TRUST"
           ]
@@ -2384,11 +2384,11 @@
           "stock_name": "慧洋-KY",
           "shares": "1000",
           "cost": "97939",
-          "close": "91.3000",
-          "gross": "91300.0000",
-          "est_sell_cost": "403",
-          "value": "90897.0000",
-          "pnl": "-7042.0000",
+          "close": "90.0000",
+          "gross": "90000.0000",
+          "est_sell_cost": "398",
+          "value": "89602.0000",
+          "pnl": "-8337.0000",
           "strategies": [
             "MARGIN"
           ]
@@ -2398,11 +2398,11 @@
           "stock_name": "晶豪科",
           "shares": "348",
           "cost": "100366",
-          "close": "200.0000",
-          "gross": "69600.0000",
-          "est_sell_cost": "307",
-          "value": "69293.0000",
-          "pnl": "-31073.0000",
+          "close": "198.0000",
+          "gross": "68904.0000",
+          "est_sell_cost": "304",
+          "value": "68600.0000",
+          "pnl": "-31766.0000",
           "strategies": [
             "BREAKOUT"
           ]
@@ -2412,11 +2412,11 @@
           "stock_name": "競國",
           "shares": "136",
           "cost": "3513.764000",
-          "close": "34.4500",
-          "gross": "4685.2000",
-          "est_sell_cost": "20",
-          "value": "4665.2000",
-          "pnl": "1151.436000",
+          "close": "33.6000",
+          "gross": "4569.6000",
+          "est_sell_cost": "19",
+          "value": "4550.6000",
+          "pnl": "1036.836000",
           "strategies": [
             "MARGIN"
           ]
@@ -2426,15 +2426,15 @@
       "new_realized": "9208.764000000000000000000000",
       "realized": "-352.236000000000000000000000",
       "open_cost": "419634.764000",
-      "market_value": "314234.2000",
+      "market_value": "311793.6000",
       "status": {
         "TRUST": "STOPPED",
         "YOY": "STOPPED",
         "MARGIN": "FOLLOW",
         "BREAKOUT": "FOLLOW"
       },
-      "unrealized": "-105400.564000",
-      "combined": "-105752.8000000000000000000000"
+      "unrealized": "-107841.164000",
+      "combined": "-108193.4000000000000000000000"
     }
   }
 }
